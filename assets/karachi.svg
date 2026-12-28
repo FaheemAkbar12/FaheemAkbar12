@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">Faheem Akbar — Karachi, Pakistan</title>
+<desc id="desc">Original animated night-time illustration inspired by Karachi's coastline, Mazar-e-Quaid and port cranes, with a glowing cyan developer terminal.</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#071321"/><stop offset=".58" stop-color="#102640"/><stop offset="1" stop-color="#23515D"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#112F40"/><stop offset="1" stop-color="#070F1C"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#55F2D5"/><stop offset="1" stop-color="#79C8FF"/></linearGradient>
+ <radialGradient id="haze"><stop stop-color="#5ACCD4" stop-opacity=".2"/><stop offset="1" stop-color="#5ACCD4" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#98C5C8" stroke-opacity=".07"/></pattern>
+ <clipPath id="frame"><rect width="1000" height="320" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="320" fill="url(#sky)"/>
+ <rect width="1000" height="320" fill="url(#grid)"/>
+ <ellipse cx="778" cy="168" rx="255" ry="160" fill="url(#haze)"/>
+ <g fill="#B9EDE6" opacity=".7"><circle cx="646" cy="45" r="1.4"/><circle cx="760" cy="34" r="1.8"/><circle cx="914" cy="57" r="1.4"/><circle cx="858" cy="24" r="1.2"/><circle cx="963" cy="88" r="1.1"/><circle cx="718" cy="78" r="1.1"/></g>
+ <circle cx="868" cy="88" r="44" fill="#F5D490" opacity=".9"/><circle cx="884" cy="76" r="44" fill="#173B4F"/>
+ <g fill="#0B2233"><path d="M536 203v-39h30v-40h25v79h13v-91h30v91h17v-60h25v60h13v-32h26v32z"/><path d="M869 203v-64h24v-34h24v98h9v-82h29v82h12v-46h33v46z"/></g>
+ <g fill="#66DFC6" opacity=".55"><path d="M611 128h5v4h-5zm12 0h5v4h-5zm-12 14h5v4h-5zm12 14h5v4h-5zm277-27h5v4h-5zm0 14h5v4h-5zm34 1h5v4h-5zm13 13h5v4h-5z"/></g>
+ <!-- Mazar-e-Quaid inspired silhouette -->
+ <g stroke="#8CF2DE" stroke-width="1.3" stroke-linejoin="round">
+ <path d="M714 198H851V205H714Z" fill="#1C4351"/>
+ <path d="M733 198V150H832V198Z" fill="#D5E4D5"/>
+ <path d="M748 150V141C748 118 783 100 783 100S818 118 818 141V150Z" fill="#F0F3DF"/>
+ <path d="M732 150H833V155H732Z" fill="#A2D0C8"/>
+ <path d="M771 198V174Q783 157 795 174V198Z" fill="#214B58"/>
+ <path d="M743 198v-32m80 32v-32" stroke="#86AFA9"/>
+ </g>
+ <!-- port cranes -->
+ <g stroke="#6EAAB4" stroke-width="2.2" fill="none" opacity=".9"><path d="M600 205V112H650L606 145M600 125L635 205M650 112V154M645 154H655"/><path d="M927 205V127H971L933 151M927 140L953 205M971 127v35"/></g>
+ <path d="M525 204H1000V320H525Z" fill="url(#sea)"/>
+ <g stroke="#55DBC9" stroke-width="1.3" opacity=".32" fill="none">
+ <path d="M552 220H665m23 0h100m39 0h140M582 245h84m55 0h111m35 0h75M540 274h168m23 0h94m53 0h93M609 300h107m28 0h162"/>
+ </g>
+ <g stroke="#78F4DB" stroke-width="1.8" opacity=".6" stroke-linecap="round">
+ <path d="M716 229h132"><animate attributeName="opacity" values=".15;.85;.15" dur="5s" repeatCount="indefinite"/></path>
+ <path d="M807 263h65"><animate attributeName="stroke-dashoffset" values="0;-40;0" dur="7s" repeatCount="indefinite" stroke-dasharray="12 10"/></path>
+ </g>
+ <g transform="translate(918 242)"><path d="M-24 0H35L25 9H-14Z" fill="#081623" stroke="#6DC7C4"/><rect x="-2" y="-9" width="16" height="9" fill="#A5D3CB"/><circle cx="35" cy="-3" r="2" fill="#EAD28E"/><animateTransform attributeName="transform" type="translate" values="900 242;923 242;900 242" dur="11s" repeatCount="indefinite"/></g>
+ <path d="M16 16H510V304H16Z" fill="#081422" fill-opacity=".85"/>
+ <rect x="28" y="28" width="477" height="264" rx="12" fill="#0B1929" fill-opacity=".91" stroke="#27505B"/>
+ <g font-family="monospace">
+ <circle cx="47" cy="45" r="4" fill="#FC826C"/><circle cx="60" cy="45" r="4" fill="#F2CE83"/><circle cx="73" cy="45" r="4" fill="#55F2D5"/>
+ <text x="91" y="49" font-size="11" letter-spacing="1.6" fill="#7FA5B1">FAHEEM@KARACHI:~</text>
+ <path d="M39 65H494" stroke="#27505B"/>
+ <text x="45" y="95" fill="#55F2D5" font-size="13" letter-spacing="2.4">HELLO, WORLD.</text>
+ <text x="42" y="147" fill="#F0FAFB" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="45" letter-spacing="-1.4">Faheem Akbar</text>
+ <text x="45" y="177" fill="#79C8FF" font-size="16">FULL-STACK • AI • DATA SCIENCE</text>
+ <text x="45" y="205" fill="#AAC2CD" font-size="14">Computer Science · Karachi, Pakistan</text>
+ <text x="45" y="254" fill="#55F2D5" font-size="15">$</text><text x="62" y="254" fill="#CEE4E9" font-size="14">build --learn --ship</text>
+ <rect x="228" y="241" width="8" height="16" rx="1" fill="#55F2D5"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.8s" repeatCount="indefinite"/></rect>
+ </g>
+ <rect x="690" y="283" width="281" height="25" rx="12.5" fill="#081827" stroke="#3B8C8D"/>
+ <text x="831" y="299" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" letter-spacing="2.4" fill="#C0EDE7">KARACHI · CITY OF LIGHTS</text>
+ </g>
+ <rect x=".75" y=".75" width="998.5" height="318.5" rx="18.5" fill="none" stroke="#28606B" stroke-width="1.5"/>
+</svg>
