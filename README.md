@@ -23,7 +23,24 @@ Ustaad AI was one of **100 projects selected from 16,000 ideas**.
 
 <a href="#tech-stack"><img width="100%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/stack-flow.svg" alt="Web apps, APIs and applied AI. Explore my tech stack."></a>
 
-I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** based in **Karachi**. I build full-stack applications and AI tools in Python, JavaScript and TypeScript, with a focus on making education and public services easier to access in Pakistan’s local languages.
+<table>
+<tr>
+<td width="70%" valign="middle">
+
+### `> whoami --verbose`
+
+I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** based in **Karachi, Pakistan**. I build full-stack applications and AI tools that help people learn and access public services in Pakistan’s local languages.
+
+**Languages** · Python, JavaScript, TypeScript  
+**Selected work** · [Ustaad AI](#ustaad-ai-at-the-national-finals) · [SahulatAI](https://github.com/FaheemAkbar12/SahulatAI)
+
+</td>
+<td width="30%" align="center" valign="middle">
+<img width="185" src="https://avatars.githubusercontent.com/u/180095851?s=400&amp;u=39835cf36e7e6eab20d65ec17728650df4da89e1&amp;v=4" alt="Faheem Akbar in a navy three-piece suit">
+<br><strong>Faheem Akbar</strong>
+</td>
+</tr>
+</table>
 
 ## Ustaad AI at the national finals
 
