@@ -7,8 +7,11 @@
 
 Computer Science Student · Sukkur IBA University · Karachi, Pakistan 🇵🇰
 
+<a href="mailto:faheemakbar.cs@gmail.com"><img height="30" src="https://img.shields.io/badge/Open_to_Work-55F2D5?style=for-the-badge&amp;labelColor=0B1929" alt="Open to Work"></a>
+
 <a href="https://faheemakbar.me/"><img height="30" src="https://img.shields.io/badge/PORTFOLIO-55F2D5?style=for-the-badge&logo=vercel&logoColor=0B1929" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/iamfaheemakbar/"><img height="30" src="https://img.shields.io/badge/LINKEDIN-1565C0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:faheemakbar.cs@gmail.com"><img height="30" src="https://img.shields.io/badge/Email-FFB474?style=for-the-badge&amp;logo=gmail&amp;logoColor=0B1929" alt="Email Faheem Akbar"></a>
 <a href="https://github.com/FaheemAkbar12?tab=repositories"><img height="30" src="https://img.shields.io/badge/REPOSITORIES-20394B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"></a>
 
 [Projects](#project-lab) &nbsp; / &nbsp; [SQL compiler](#engineering-spotlight) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [Tech stack](#tech-stack)
@@ -118,6 +121,8 @@ See the [compiler documentation](https://github.com/FaheemAkbar12/Smart-SQL-Quer
 **Let's connect.** Interested in software engineering, applied AI or collaborating on a project?
 
 [Portfolio](https://faheemakbar.me/) &nbsp; • &nbsp; [LinkedIn](https://www.linkedin.com/in/iamfaheemakbar/) &nbsp; • &nbsp; [GitHub](https://github.com/FaheemAkbar12)
+
+[faheemakbar.cs@gmail.com](mailto:faheemakbar.cs@gmail.com)
 
 [↑ Back to Karachi](#top)
 
