@@ -19,7 +19,7 @@ Ustaad AI was one of **100 projects selected from 16,000 ideas**.
 <a href="https://www.instagram.com/faheemakbar85"><img height="30" src="https://img.shields.io/badge/INSTAGRAM-101419?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF487D" alt="Instagram"></a>
 <a href="https://github.com/FaheemAkbar12?tab=repositories"><img height="30" src="https://img.shields.io/badge/REPOSITORIES-20394B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"></a>
 
-[Projects](#project-lab) &nbsp; / &nbsp; [SQL compiler](#engineering-spotlight) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [Tech stack](#tech-stack)
+[Projects](#project-lab) &nbsp; / &nbsp; [SQL compiler](#engineering-spotlight) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [Certificates](#certificates-and-badges) &nbsp; / &nbsp; [Tech stack](#tech-stack)
 
 </div>
 
@@ -139,6 +139,44 @@ See the [compiler documentation](https://github.com/FaheemAkbar12/Smart-SQL-Quer
 </details>
 
 </div>
+
+### Contribution Snake
+
+<img src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/contribution-snake.svg" width="100%" alt="Snake collecting my active GitHub days from the December 28, 2026 calendar snapshot">
+
+[**Download and play Snake**](https://github.com/FaheemAkbar12/FaheemAkbar12/raw/refs/heads/main/Contribution-Snake.html) · Open the downloaded HTML file in your browser. Use arrow keys, WASD or swipe.
+
+<a name="certificates-and-badges"></a>
+
+## 📜 Certificates & Badges
+
+<table>
+<tr>
+<td align="center" width="33%" valign="middle"><strong>Design Prompts for Everyday Work Tasks</strong><br><sub>Google · Coursera</sub><br><br>Grade: 95.83%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/A19TG35HQTMX"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Design Prompts for Everyday Work Tasks"></a></td>
+<td align="center" width="33%" valign="middle"><strong>Start Writing Prompts like a Pro</strong><br><sub>Google · Coursera</sub><br><br>Grade: 83.33%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/WIMF3IWUOPUV"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Start Writing Prompts like a Pro"></a></td>
+<td align="center" width="33%" valign="middle"><strong>IT Security: Defense against the Digital Dark Arts</strong><br><sub>Google · Coursera</sub><br><br>Grade: 96.06%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/A2SHBND0DRZO"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for IT Security: Defense against the Digital Dark Arts"></a></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="middle"><strong>Operating Systems and You: Becoming a Power User</strong><br><sub>Google · Coursera</sub><br><br>Grade: 95.83%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/BVZQ9FC5HSCK"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Operating Systems and You: Becoming a Power User"></a></td>
+<td align="center" width="33%" valign="middle"><strong>Introduction to Generative AI</strong><br><sub>Google Cloud · Coursera</sub><br><br>Grade: 100%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/5XHJ988Z0RUQ"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Introduction to Generative AI"></a></td>
+<td align="center" width="33%" valign="middle"><strong>System Administration and IT Infrastructure Services</strong><br><sub>Google · Coursera</sub><br><br>Grade: 92.13%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/OWISPZ9QQHT1"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for System Administration and IT Infrastructure Services"></a></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="middle"><strong>The Bits and Bytes of Computer Networking</strong><br><sub>Google · Coursera</sub><br><br>Grade: 97.10%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/8WZSULC9IAOG"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for The Bits and Bytes of Computer Networking"></a></td>
+<td align="center" width="33%" valign="middle"><strong>Accelerate Your Job Search with AI</strong><br><sub>Google · Coursera</sub><br><br>Grade: 100%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/ZGHASOJFOEO7"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Accelerate Your Job Search with AI"></a></td>
+<td align="center" width="33%" valign="middle"><strong>Speed Up Data Analysis and Presentation Building</strong><br><sub>Google · Coursera</sub><br><br>Grade: 100%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/WHWQ05B1P7GY"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Speed Up Data Analysis and Presentation Building"></a></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="middle"><strong>Technical Support Fundamentals</strong><br><sub>Google · Coursera</sub><br><br>Grade: 95.75%<br><br><a href="https://www.coursera.org/account/accomplishments/verify/NU2H4UG8AFFT"><img src="https://img.shields.io/badge/View-Credential-008678?style=for-the-badge" alt="View credential for Technical Support Fundamentals"></a></td>
+<td align="center" width="33%" valign="middle"><strong>Introduction to Python</strong><br><sub>DataCamp</sub><br><br>Completed: Aug 28, 2025<br><br><img src="https://img.shields.io/badge/Completed-21657C?style=flat-square" alt="Completed"></td>
+<td align="center" width="33%" valign="middle"><strong>Introduction to Statistics in Python</strong><br><sub>DataCamp</sub><br><br>Completed: Oct 03, 2025<br><br><img src="https://img.shields.io/badge/Completed-21657C?style=flat-square" alt="Completed"></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="middle"><strong>Freelancing &amp; E-Commerce Management</strong><br><sub>DigiSkills</sub><br><br>Batch 11<br><br><img src="https://img.shields.io/badge/Completed-21657C?style=flat-square" alt="Completed"></td>
+<td align="center" width="33%" valign="middle"><strong>Graphic Designing &amp; Video Editing</strong><br><sub>DigiSkills</sub><br><br>DSTP 3.0 · Batch 1<br><br><img src="https://img.shields.io/badge/Completed-21657C?style=flat-square" alt="Completed"></td>
+<td align="center" width="33%" valign="middle"><strong>Certificate in Computer (CIT)</strong><br><sub>Government Descon Computer Training Center, Kashmore</sub><br><br>Completed 2021<br><br><img src="https://img.shields.io/badge/Completed-21657C?style=flat-square" alt="Completed"></td>
+</tr>
+</table>
 
 ## Tech stack
 
