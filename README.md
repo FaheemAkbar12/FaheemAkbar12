@@ -1,7 +1,7 @@
 <a name="top"></a>
 <div align="center">
 
-<a href="https://faheemakbar.me/"><img width="100%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/karachi.svg" alt="Faheem Akbar — full-stack, AI and data science; Karachi, Pakistan. Animated waterfront skyline."></a>
+<a href="https://faheemakbar.me/"><img width="100%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/journey.svg" alt="Faheem Akbar — Lansdowne Bridge in Sukkur, Mazar-e-Quaid in Karachi and Faisal Mosque in Islamabad."></a>
 
 **Full-Stack Development · Applied AI · Data Science**
 
@@ -23,13 +23,13 @@ Ustaad AI was one of **100 projects selected from 8,000 ideas**.
 
 <a href="#tech-stack"><img width="100%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/stack-flow.svg" alt="Web apps, APIs and applied AI. Explore my tech stack."></a>
 
-I'm **Faheem Akbar**, a computer science student based in **Karachi, Pakistan**. I build web applications and AI tools in Python, JavaScript and TypeScript. I’m especially interested in building tools for people who learn and work in Pakistan’s local languages.
+I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** based in **Karachi**. I build full-stack applications and AI tools in Python, JavaScript and TypeScript, with a focus on making education and public services easier to access in Pakistan’s local languages.
 
 ## Ustaad AI at the national finals
 
 [**Ustaad AI**](https://github.com/FaheemAkbar12/UstadAI) started with a question. How can children who are still learning to read use an AI tutor in Urdu? I helped build a voice-first learning space where children can practice Urdu letters, solve math problems and choose what happens next in a story. The classroom side pairs live lessons with AI-assisted Q&A and turns lecture transcripts into study notes.
 
-**From idea to prototype.** I proposed Ustaad AI in the first round of Alibaba’s national hackathon, which focused on original ideas that addressed real needs. I then built the prototype that took us through the online evaluation.
+**Sukkur · From idea to prototype.** My journey began as a computer science student at Sukkur IBA University. I proposed Ustaad AI for Alibaba’s national hackathon and built the prototype that took us through the online evaluation.
 
 **Karachi to Islamabad.** I pitched Ustaad AI in person at the [National Aerospace Science and Technology Park (NASTP)](https://nastp.gov.pk/) in Karachi. That regional pitch earned us a place among the **top 100 out of 8,000 ideas**. I presented again at the **Pak-China Friendship Centre in Islamabad**, where we finished as **national runners-up**.
 
@@ -136,6 +136,6 @@ See the [compiler documentation](https://github.com/FaheemAkbar12/Smart-SQL-Quer
 
 [faheemakbar.cs@gmail.com](mailto:faheemakbar.cs@gmail.com)
 
-[↑ Back to Karachi](#top)
+[↑ Back to the journey](#top)
 
 </div>
