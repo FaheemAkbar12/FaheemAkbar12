@@ -27,7 +27,7 @@ Ustaad AI was one of **100 projects selected from 16,000 ideas**.
 
 <table>
 <tr>
-<td width="70%" valign="middle">
+<td width="60%" valign="top">
 
 ### `> whoami --verbose`
 
@@ -37,9 +37,16 @@ I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** 
 **Selected work** · [Ustaad AI](#ustaad-ai-at-the-national-finals) · [SahulatAI](https://github.com/FaheemAkbar12/SahulatAI)
 
 </td>
-<td width="30%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 <img width="185" src="https://avatars.githubusercontent.com/u/180095851?s=400&amp;u=39835cf36e7e6eab20d65ec17728650df4da89e1&amp;v=4" alt="Faheem Akbar in a navy three-piece suit">
 <br><strong>Faheem Akbar</strong>
+
+### `> stats --live`
+
+<a href="#github-activity"><img width="100%" src="https://github-readme-stats-fast.vercel.app/api?username=FaheemAkbar12&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;bg_color=0B1929&amp;text_color=E6F1FF&amp;icon_color=55F2D5&amp;ring_color=55F2D5" alt="Faheem Akbar GitHub statistics"></a>
+<br>
+<a href="https://github.com/FaheemAkbar12?tab=overview#js-contribution-activity"><img width="100%" src="https://streak-stats.demolab.com/?user=FaheemAkbar12&amp;theme=dark&amp;hide_border=true&amp;background=0B1929&amp;ring=55F2D5&amp;fire=F3C781&amp;currStreakLabel=55F2D5" alt="GitHub contribution streak statistics"></a>
+
 </td>
 </tr>
 </table>
@@ -126,9 +133,7 @@ See the [compiler documentation](https://github.com/FaheemAkbar12/Smart-SQL-Quer
 [Contribution history](https://github.com/FaheemAkbar12?tab=overview#js-contribution-activity) &nbsp; • &nbsp; [All repositories](https://github.com/FaheemAkbar12?tab=repositories)
 
 <details>
-<summary><b>View contribution streaks and 3D activity</b></summary>
-<br>
-<img width="510" src="https://streak-stats.demolab.com/?user=FaheemAkbar12&amp;theme=dark&amp;hide_border=true&amp;background=0B1929&amp;ring=55F2D5&amp;fire=F3C781&amp;currStreakLabel=55F2D5" alt="GitHub contribution streak statistics">
+<summary><b>View 3D activity</b></summary>
 <br>
 <img width="100%" src="https://gitshine.com/card/FaheemAkbar12?layout=city&amp;theme=dark" alt="Three-dimensional GitHub contribution skyline">
 </details>
