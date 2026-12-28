@@ -31,7 +31,13 @@ I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** 
 
 I proposed Ustaad AI to help children who are still learning to read. They can speak to an Urdu assistant, practice letters and math, and choose what happens next in a story. In live classes, students can ask questions and review AI-generated notes from lecture transcripts.
 
+<a href="https://faheemakbar.me/#ask-chulbuli"><img align="right" width="115" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/chulbuli.svg" alt="Chulbuli waving. Ask about Faheem’s work."></a>
+
 **Chulbuli**, the parrot guide, gives spoken instructions in Urdu and English. Children can listen before each activity, earn stars and pick up where they left off.
+
+[Ask Chulbuli about my work ↗](https://faheemakbar.me/#ask-chulbuli)
+
+<br clear="right">
 
 As a computer science student at Sukkur IBA University, I took Ustaad AI from the idea round to a working prototype for the online evaluation. I pitched it at [NASTP in Karachi](https://nastp.gov.pk/), where we qualified for the national final as one of **100 projects selected from 16,000 ideas**. I delivered our final pitch at the [Pakistan-China Friendship Center in Islamabad](https://www.google.com/maps/search/?api=1&query=Pakistan-China+Friendship+Center+Islamabad), where we finished as **runners-up**.
 
