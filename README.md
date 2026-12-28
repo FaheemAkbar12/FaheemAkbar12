@@ -7,8 +7,8 @@
 
 Computer Science Student · Sukkur IBA University · Karachi, Pakistan 🇵🇰
 
-**[National runner-up · Alibaba hackathon](#ustaad-ai-at-the-national-finals)**  
-Ustaad AI was one of **100 projects selected from 8,000 ideas**.
+**[ALIBABA HACKATHON · NATIONAL FINALIST](#ustaad-ai-at-the-national-finals)**  
+Ustaad AI was one of **100 projects selected from 16,000 ideas**.
 
 <a href="mailto:faheemakbar.cs@gmail.com"><img height="30" src="https://img.shields.io/badge/Open_to_Work-55F2D5?style=for-the-badge&amp;labelColor=0B1929" alt="Open to Work"></a>
 
@@ -27,11 +27,13 @@ I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** 
 
 ## Ustaad AI at the national finals
 
-[**Ustaad AI**](https://github.com/FaheemAkbar12/UstadAI) started with a question. How can children who are still learning to read use an AI tutor in Urdu? I helped build a voice-first learning space where children can practice Urdu letters, solve math problems and choose what happens next in a story. The classroom side pairs live lessons with AI-assisted Q&A and turns lecture transcripts into study notes.
+### [Ustaad AI · Learning in Urdu, Sindhi and English](https://github.com/FaheemAkbar12/UstadAI)
 
-**Sukkur · From idea to prototype.** My journey began as a computer science student at Sukkur IBA University. I proposed Ustaad AI for Alibaba’s national hackathon and built the prototype that took us through the online evaluation.
+I proposed Ustaad AI to help children who are still learning to read. They can speak to an Urdu assistant, practice letters and math, and choose what happens next in a story. In live classes, students can ask questions and review AI-generated notes from lecture transcripts.
 
-**Karachi to Islamabad.** I pitched Ustaad AI in person at the [National Aerospace Science and Technology Park (NASTP)](https://nastp.gov.pk/) in Karachi. That regional pitch earned us a place among the **top 100 out of 8,000 ideas**. I presented again at the **Pak-China Friendship Centre in Islamabad**, where we finished as **national runners-up**.
+**Chulbuli**, the parrot guide, gives spoken instructions in Urdu and English. Children can listen before each activity, earn stars and pick up where they left off.
+
+As a computer science student at Sukkur IBA University, I took Ustaad AI from the idea round to a working prototype for the online evaluation. I pitched it at [NASTP in Karachi](https://nastp.gov.pk/), where we qualified for the national final as one of **100 projects selected from 16,000 ideas**. I delivered our final pitch at the [Pakistan-China Friendship Center in Islamabad](https://www.google.com/maps/search/?api=1&query=Pakistan-China+Friendship+Center+Islamabad), where we finished as **runners-up**.
 
 ## Project lab
 
@@ -43,7 +45,7 @@ I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** 
 | [SahulatAI](https://github.com/FaheemAkbar12/SahulatAI) | A DevFest Pakistan buildathon prototype for multilingual civic and utility workflows in Sindhi, Urdu and English. |
 | [AI Legal Intelligence Platform](https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform) | A Python-based prototype for parsing documents, retrieving Pakistani constitutional text and AI-assisted legal research. |
 | [RentItOut](https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project) | Item rentals, ride-sharing listings, booking flows and user dashboards. |
-| [Ustaad AI](https://github.com/FaheemAkbar12/UstadAI) | Urdu voice activities, interactive stories and AI-generated lecture notes. [National runner-up at Alibaba’s hackathon](#ustaad-ai-at-the-national-finals). |
+| [Ustaad AI](https://github.com/FaheemAkbar12/UstadAI) | Learning in Urdu, Sindhi and English with Chulbuli, interactive stories and AI lecture notes. [National finalist at Alibaba’s hackathon](#ustaad-ai-at-the-national-finals). |
 
 ### Explore the code
 
@@ -52,7 +54,7 @@ I’m **Faheem Akbar**, a computer science student at **Sukkur IBA University** 
   <a href="https://github.com/FaheemAkbar12/SahulatAI"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/sahulat.svg" alt="SahulatAI — multilingual civic services prototype"></a>
   <a href="https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/legal.svg" alt="AI-Powered Legal Intelligence Platform — document analysis and legal search"></a>
   <a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/rent.svg" alt="RentItOut — rental and travel sharing web platform"></a>
-  <a href="https://github.com/FaheemAkbar12/UstadAI"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/ustad.svg" alt="Ustaad AI — Alibaba hackathon national runner-up, Urdu-first learning and AI lecture notes"></a>
+  <a href="https://github.com/FaheemAkbar12/UstadAI"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/ustad.svg" alt="Ustaad AI — Alibaba hackathon national finalist, learning in Urdu, Sindhi and English and AI lecture notes"></a>
 </p>
 
 <details>
