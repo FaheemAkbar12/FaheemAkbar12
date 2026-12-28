@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 122">
+<title>SQL query → Syntax tree → Logical plan → Optimized plan</title>
+<rect width="960" height="122" rx="16" fill="#091928"/>
+<path d="M60 61H900" stroke="#275061" stroke-width="2"/>
+<path d="M60 61H900" stroke="#55f2d5" stroke-width="3" stroke-dasharray="26 94"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="1.6s" repeatCount="indefinite"/></path>
+<g transform="translate(120 61)">
+<rect x="-96" y="-38" width="192" height="76" rx="13" fill="#10283b" stroke="#31566b"/>
+<g stroke="#55f2d5" stroke-width="2.4" stroke-linejoin="round" fill="none" transform="translate(0 -14)"><path d="M-15 -8L-6 0 -15 8 M-1 8H14"/></g>
+<text y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#effaff">SQL query</text></g>
+<g transform="translate(360 61)">
+<rect x="-96" y="-38" width="192" height="76" rx="13" fill="#10283b" stroke="#31566b"/>
+<g stroke="#79c8ff" stroke-width="2.4" stroke-linejoin="round" fill="none" transform="translate(0 -14)"><path d="M0 -10V0 M-14 9V0H14V9 M0 0V9"/></g>
+<text y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#effaff">Syntax tree</text></g>
+<g transform="translate(600 61)">
+<rect x="-96" y="-38" width="192" height="76" rx="13" fill="#10283b" stroke="#31566b"/>
+<g stroke="#ffc483" stroke-width="2.4" stroke-linejoin="round" fill="none" transform="translate(0 -14)"><path d="M-15 -9H15 M-15 0H6 M-15 9H11"/></g>
+<text y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#effaff">Logical plan</text></g>
+<g transform="translate(840 61)">
+<rect x="-96" y="-38" width="192" height="76" rx="13" fill="#10283b" stroke="#31566b"/>
+<g stroke="#55f2d5" stroke-width="2.4" stroke-linejoin="round" fill="none" transform="translate(0 -14)"><path d="M-13 0L-4 9 14 -10"/></g>
+<text y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#effaff">Optimized plan</text></g>
+</svg>
