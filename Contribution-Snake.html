@@ -25,7 +25,7 @@ function toggle(){clearTimeout(timer);if(state==='playing')state='paused';else{i
 function turn(v){if(v!==-d)next=v;if(state==='ready')toggle()}
 go.onclick=toggle
 document.querySelectorAll('nav button').forEach((el,i)=>el.onclick=()=>turn(dir[i]))
-onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.isComposing)return;let k=e.key.toLowerCase(),v=({arrowleft:-1,arrowup:-28,arrowdown:28,arrowright:1,a:-1,w:-28,s:28,d:1})[k];if(v||k===' '){e.preventDefault();if(v)turn(v);else if(!e.repeat)toggle()}}
+onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.isComposing)return;if(e.key===' '&&e.target?.tagName==='BUTTON')return;let k=e.key.toLowerCase(),v=({arrowleft:-1,arrowup:-28,arrowdown:28,arrowright:1,a:-1,w:-28,s:28,d:1})[k];if(v||k===' '){e.preventDefault();if(v)turn(v);else if(!e.repeat)toggle()}}
 let start;board.onpointerdown=e=>{start=[e.clientX,e.clientY];board.setPointerCapture(e.pointerId)}
 board.onpointercancel=()=>{start=null}
 board.onpointerup=e=>{if(!start)return;let x=e.clientX-start[0],y=e.clientY-start[1];if(Math.max(Math.abs(x),Math.abs(y))>10)turn(Math.abs(x)>Math.abs(y)?Math.sign(x):28*Math.sign(y));start=null}
