@@ -144,7 +144,11 @@ See the [compiler documentation](https://github.com/FaheemAkbar12/Smart-SQL-Quer
 
 <img src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/contribution-snake.svg" width="100%" alt="Snake collecting my active GitHub days from the December 28, 2026 calendar snapshot">
 
-[**Download and play Snake**](https://github.com/FaheemAkbar12/FaheemAkbar12/raw/refs/heads/main/Contribution-Snake.html) · Open the downloaded HTML file in your browser. Use arrow keys, WASD or swipe.
+The animation above follows my GitHub contribution calendar as of December 28, 2026.
+
+[**Download and play Snake**](https://github.com/FaheemAkbar12/FaheemAkbar12/raw/refs/heads/main/Contribution-Snake.html) · Open the HTML file in a browser to play offline.
+
+Collect mint squares and avoid the walls and your tail. Steer with **arrow keys**, **WASD** or a **swipe**. Press **Space** to pause or resume, or select **Play again** after a collision.
 
 <a name="certificates-and-badges"></a>
 
