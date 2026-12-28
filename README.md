@@ -32,6 +32,7 @@ I'm **Faheem Akbar**, a computer science student based in **Karachi, Pakistan**.
 | [SahulatAI](https://github.com/FaheemAkbar12/SahulatAI) | A DevFest Pakistan buildathon prototype for multilingual civic and utility workflows in Sindhi, Urdu and English. |
 | [AI Legal Intelligence Platform](https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform) | A Python-based prototype for parsing documents, retrieving Pakistani constitutional text and AI-assisted legal research. |
 | [RentItOut](https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project) | Item rentals, ride-sharing listings, booking flows and user dashboards. |
+| [UstadAI](https://github.com/FaheemAkbar12/UstadAI) | A Next.js learning platform with live video classes and AI assistance. |
 
 ### Explore the code
 
@@ -40,12 +41,12 @@ I'm **Faheem Akbar**, a computer science student based in **Karachi, Pakistan**.
   <a href="https://github.com/FaheemAkbar12/SahulatAI"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/sahulat.svg" alt="SahulatAI — multilingual civic services prototype"></a>
   <a href="https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/legal.svg" alt="AI-Powered Legal Intelligence Platform — document analysis and legal search"></a>
   <a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/rent.svg" alt="RentItOut — rental and travel sharing web platform"></a>
+  <a href="https://github.com/FaheemAkbar12/UstadAI"><img width="48%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/ustad.svg" alt="UstadAI — online classes and AI assistance"></a>
 </p>
 
 <details>
 <summary><b>Explore additional projects and coursework</b></summary>
 
-- [UstadAI](https://github.com/FaheemAkbar12/UstadAI) · Next.js project.
 - [E-Commerce application](https://github.com/FaheemAkbar12/E-Commerce-App-OOP-JAVA-DSA-) · Java Swing and OOP.
 - [Bank Management System](https://github.com/FaheemAkbar12/Bank-Management-System-Java-GUI-1styear-project) · Java GUI.
 - [Data Structures & Algorithms](https://github.com/FaheemAkbar12/FaheemAkbar) · Java, C++ and Python practice.
