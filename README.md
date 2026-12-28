@@ -14,7 +14,9 @@ Ustaad AI was one of **100 projects selected from 16,000 ideas**.
 
 <a href="https://faheemakbar.me/"><img height="30" src="https://img.shields.io/badge/PORTFOLIO-55F2D5?style=for-the-badge&logo=vercel&logoColor=0B1929" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/iamfaheemakbar/"><img height="30" src="https://img.shields.io/badge/LINKEDIN-1565C0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://x.com/fammyalpha"><img height="30" src="https://img.shields.io/badge/TWITTER-101419?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X (Twitter)"></a>
 <a href="mailto:faheemakbar.cs@gmail.com"><img height="30" src="https://img.shields.io/badge/Email-FFB474?style=for-the-badge&amp;logo=gmail&amp;logoColor=0B1929" alt="Email Faheem Akbar"></a>
+<a href="https://www.instagram.com/faheemakbar85"><img height="30" src="https://img.shields.io/badge/INSTAGRAM-101419?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF487D" alt="Instagram"></a>
 <a href="https://github.com/FaheemAkbar12?tab=repositories"><img height="30" src="https://img.shields.io/badge/REPOSITORIES-20394B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"></a>
 
 [Projects](#project-lab) &nbsp; / &nbsp; [SQL compiler](#engineering-spotlight) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [Tech stack](#tech-stack)
