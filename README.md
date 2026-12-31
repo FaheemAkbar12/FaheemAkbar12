@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<a href="https://faheemakbar.me/"><img width="100%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/journey.svg" alt="Faheem Akbar — Lansdowne Bridge in Sukkur, Mazar-e-Quaid in Karachi and Faisal Mosque in Islamabad."></a>
+<a href="https://faheemakbar.me/"><img width="100%" src="https://raw.githubusercontent.com/FaheemAkbar12/FaheemAkbar12/main/assets/journey.svg" alt="Faheem Akbar — Lansdowne Bridge in Sukkur, Mazar-e-Quaid in Karachi and Faisal Mosque in Islamabad on October 24, 2026. [Photos from the finals](https://www.linkedin.com/feed/update/urn:li:activity:7523257513962631168/)"></a>
 
 <div align="center">
 
@@ -19,9 +19,14 @@ I’m **Faheem Akbar**. I build web applications and AI tools that help people l
 
 **How can children use a learning app before they can read?** I proposed [Ustaad AI](https://github.com/FaheemAkbar12/UstadAI) and led development of a working prototype. Children can speak in Urdu, practice letters and math, and decide what happens next in a story. The platform supports Urdu, Sindhi and English.
 
-Our team finished as **national runners-up at the Alibaba Hackathon**. We were one of 100 finalists selected from 16,000 ideas. I pitched at NASTP in Karachi and delivered our final pitch at the Pakistan-China Friendship Center in Islamabad.
+Our team finished as **national runners-up at the Alibaba Cloud AI Hackathon Pakistan 2026**. We were one of 100 finalists selected from 16,000 ideas. I pitched at NASTP in Karachi and delivered our final pitch at the Pakistan-China Friendship Center in Islamabad.
 
 [Follow the journey](https://faheemakbar.me/journey.html) · [Ask Chulbuli about my work](https://faheemakbar.me/#ask-chulbuli)
+
+## Internship and competition highlights
+
+- EncoderX named me [Full Stack Development Topper](https://www.linkedin.com/feed/update/urn:li:share:7491214641776324608/) for my internship work.
+- My team, PrismTech, [reached the top 24 out of 128 teams](https://www.linkedin.com/feed/update/urn:li:activity:7505517832709935104/) in League of Launchers 2, an eight-week entrepreneurship competition.
 
 ## Currently building
 
